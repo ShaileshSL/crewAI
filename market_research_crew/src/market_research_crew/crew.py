@@ -7,7 +7,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-# tool for the agent
+# tools for the agent
 web_search_tool = SerperDevTool()
 web_scraping_tool = ScrapeWebsiteTool()
 selenium_scraping_tool = SeleniumScrapingTool()
