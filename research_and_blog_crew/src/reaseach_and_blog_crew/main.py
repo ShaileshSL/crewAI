@@ -12,6 +12,6 @@ def run():
     try:
         ResearchAndBlogCrew().crew().kickoff(inputs=inputs)
     except Exception as e:
-        raise Exception(f"An error occurred while running the crew: {e}")
+        raise Exception(f"An error occurred while running crew: {e}")
 
 
