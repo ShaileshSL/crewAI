@@ -106,7 +106,7 @@ class MarketResearchCrew():
             output_file="reports/report.md"
         )
         
-    # ================= Crew ===========================
+    # ====================== Crew ===========================
     
     @crew
     def crew(self) -> Crew:
