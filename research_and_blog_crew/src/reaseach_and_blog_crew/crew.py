@@ -11,7 +11,7 @@ class ResearchAndBlogCrew():
     agents: list[BaseAgent]
     tasks: list[Task]
     
-    # define the paths of config files
+    # defining the paths of config files
     agents_config = "config/agents.yaml"
     tasks_config = "config/tasks.yaml"
     
