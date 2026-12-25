@@ -4,7 +4,7 @@ from crewai.agents.agent_builder.base_agent import BaseAgent
 from typing import List
 
 
-# Defining the class for crew
+# Defining the class for the crew
 @CrewBase
 class ResearchAndBlogCrew():
     
